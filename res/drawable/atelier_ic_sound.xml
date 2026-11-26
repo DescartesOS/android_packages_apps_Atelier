@@ -1,9 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: DescartesOS
-     SPDX-License-Identifier: Apache-2.0
--->
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:width="40dp" android:height="40dp" android:drawable="@drawable/atelier_shape_sound" />
-    <item android:width="22dp" android:height="22dp" android:gravity="center" android:drawable="@drawable/atelier_glyph_sound" />
-</layer-list>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M4.5,9.5 L8,9.5 L12.5,5.5 L12.5,18.5 L8,14.5 L4.5,14.5 C3.95,14.5 3.5,14.05 3.5,13.5 L3.5,10.5 C3.5,9.95 3.95,9.5 4.5,9.5 Z"
+        android:strokeColor="#E8E7EC"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M15.8,9.2 C16.9,10.2 16.9,13.8 15.8,14.8 M18.4,6.8 C20.8,9.2 20.8,14.8 18.4,17.2"
+        android:strokeColor="#E8E7EC"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+</vector>

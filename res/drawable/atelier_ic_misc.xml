@@ -1,9 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: DescartesOS
-     SPDX-License-Identifier: Apache-2.0
--->
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:width="40dp" android:height="40dp" android:drawable="@drawable/atelier_shape_misc" />
-    <item android:width="22dp" android:height="22dp" android:gravity="center" android:drawable="@drawable/atelier_glyph_misc" />
-</layer-list>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M5,7 L19,7 M5,12 L19,12 M5,17 L19,17"
+        android:strokeColor="#E8E7EC"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M9,7m-1.8,0a1.8,1.8 0,1 1,3.6 0a1.8,1.8 0,1 1,-3.6 0"
+        android:fillColor="#201F24"
+        android:strokeColor="#E8E7EC"
+        android:strokeWidth="1.5" />
+    <path
+        android:pathData="M15,12m-1.8,0a1.8,1.8 0,1 1,3.6 0a1.8,1.8 0,1 1,-3.6 0"
+        android:fillColor="#201F24"
+        android:strokeColor="#E8E7EC"
+        android:strokeWidth="1.5" />
+    <path
+        android:pathData="M11,17m-1.8,0a1.8,1.8 0,1 1,3.6 0a1.8,1.8 0,1 1,-3.6 0"
+        android:fillColor="#201F24"
+        android:strokeColor="#E8E7EC"
+        android:strokeWidth="1.5" />
+</vector>

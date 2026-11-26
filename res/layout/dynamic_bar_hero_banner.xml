@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-     Copyright (C) 2026 crDroid Android Project
-     SPDX-License-Identifier: Apache-2.0
--->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="vertical"
-    android:paddingVertical="4dp">
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="6dp">
 
     <FrameLayout
         android:layout_width="match_parent"
@@ -17,8 +14,8 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
             android:gravity="center_horizontal"
+            android:orientation="vertical"
             android:padding="24dp">
 
             <com.crdroid.settings.fragments.statusbar.DynamicBarHeroBannerView
@@ -33,9 +30,10 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
                 android:text="@string/dynamic_bar"
-                android:textAppearance="?android:attr/textAppearanceMedium"
-                android:textStyle="bold" />
+                android:textColor="@color/descartes_text_primary"
+                android:textSize="17sp" />
 
             <Space
                 android:layout_width="0dp"
@@ -44,10 +42,11 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
                 android:text="@string/dynamic_bar_summary"
-                android:textAppearance="?android:attr/textAppearanceSmall"
-                android:textColor="?android:attr/textColorSecondary"
-                android:gravity="center" />
+                android:textColor="@color/descartes_text_secondary"
+                android:textSize="13.5sp" />
 
         </LinearLayout>
 

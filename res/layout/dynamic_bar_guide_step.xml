@@ -1,8 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-     Copyright (C) 2026 crDroid Android Project
-     SPDX-License-Identifier: Apache-2.0
--->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -11,9 +7,9 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:gravity="top"
         android:orientation="horizontal"
-        android:padding="16dp"
-        android:gravity="top">
+        android:padding="16dp">
 
         <FrameLayout
             android:layout_width="44dp"
@@ -29,10 +25,10 @@
                     android:id="@+id/step_icon"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-                    android:padding="8dp"
+                    android:contentDescription="@null"
+                    android:padding="9dp"
                     android:scaleType="fitCenter"
-                    android:tint="?android:attr/textColorPrimaryInverse"
-                    android:contentDescription="@null" />
+                    android:tint="@color/descartes_icon_tint" />
 
             </FrameLayout>
 
@@ -44,6 +40,7 @@
                 android:layout_marginEnd="-2dp"
                 android:layout_marginBottom="-2dp"
                 android:background="@drawable/dynamic_bar_guide_step_badge"
+                android:fontFamily="sans-serif-medium"
                 android:gravity="center"
                 android:includeFontPadding="false"
                 android:minWidth="18dp"
@@ -52,15 +49,13 @@
                 android:paddingTop="1dp"
                 android:paddingRight="4dp"
                 android:paddingBottom="1dp"
-                android:textAppearance="?android:attr/textAppearanceSmall"
-                android:textColor="?android:attr/colorAccent"
-                android:textSize="10sp"
-                android:textStyle="bold" />
+                android:textColor="@color/descartes_text_primary"
+                android:textSize="10sp" />
 
         </FrameLayout>
 
         <Space
-            android:layout_width="12dp"
+            android:layout_width="14dp"
             android:layout_height="0dp" />
 
         <LinearLayout
@@ -73,9 +68,9 @@
                 android:id="@+id/step_title"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:textAppearance="?android:attr/textAppearanceSmall"
-                android:textStyle="bold"
-                android:textColor="?android:attr/textColorPrimary" />
+                android:fontFamily="sans-serif-medium"
+                android:textColor="@color/descartes_text_primary"
+                android:textSize="15sp" />
 
             <Space
                 android:layout_width="0dp"
@@ -85,8 +80,9 @@
                 android:id="@+id/step_body"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:textAppearance="?android:attr/textAppearanceSmall"
-                android:textColor="?android:attr/textColorSecondary" />
+                android:fontFamily="sans-serif"
+                android:textColor="@color/descartes_text_secondary"
+                android:textSize="13.5sp" />
 
         </LinearLayout>
 
