@@ -1,220 +1,134 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: DescartesOS
-     SPDX-License-Identifier: Apache-2.0
--->
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layoutAnimation="@anim/descartes_stagger"
+    android:background="@color/descartes_bg_root"
     android:orientation="vertical"
-    android:paddingHorizontal="16dp"
     android:paddingBottom="8dp">
-
-    <TextView
-        android:id="@+id/atelier_version"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="4dp"
-        android:layout_marginBottom="16dp"
-        android:background="@drawable/atelier_version_chip"
-        android:fontFamily="variable-label-large-emphasized"
-        android:paddingHorizontal="14dp"
-        android:paddingVertical="8dp"
-        android:textColor="@color/settingslib_materialColorOnTertiaryContainer"
-        android:textSize="13sp" />
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="@dimen/atelier_bento_height"
-        android:layoutAnimation="@anim/descartes_stagger"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="12dp"
+        android:gravity="center_vertical"
         android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="-0.01"
+            android:text="@string/ui_title"
+            android:textColor="@color/descartes_text_primary"
+            android:textSize="16.5sp" />
+
+        <TextView
+            android:id="@+id/atelier_version"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/atelier_version_chip"
+            android:fontFamily="sans-serif-medium"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="5dp"
+            android:textColor="@color/descartes_text_secondary"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/descartes_bg_card"
+        android:clipToOutline="true"
+        android:orientation="vertical">
 
         <LinearLayout
             android:id="@+id/themes"
-            style="@style/AtelierTile"
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:background="@drawable/atelier_tile_hero">
-
-            <FrameLayout
-                android:layout_width="@dimen/atelier_hero_icon"
-                android:layout_height="@dimen/atelier_hero_icon">
-
-                <ImageView
-                    style="@style/AtelierTileShape"
-                    android:src="@drawable/descartes_shape_cookie"
-                    android:tint="@color/settingslib_materialColorPrimary" />
-
-                <ImageView
-                    style="@style/AtelierTileGlyph"
-                    android:layout_width="32dp"
-                    android:layout_height="32dp"
-                    android:src="@drawable/ic_themes"
-                    android:tint="@color/settingslib_materialColorOnPrimary" />
-            </FrameLayout>
-
-            <Space
-                android:layout_width="0dp"
-                android:layout_height="0dp"
-                android:layout_weight="1" />
-
-            <TextView
-                style="@style/AtelierTileTitle"
-                android:text="@string/ui_title"
-                android:textColor="@color/settingslib_materialColorOnPrimaryContainer"
-                android:textSize="24sp" />
-
-            <TextView
-                style="@style/AtelierTileSummary"
-                android:maxLines="3"
-                android:text="@string/prismatic_summary"
-                android:textColor="@color/settingslib_materialColorOnPrimaryContainer" />
-        </LinearLayout>
-
-        <Space
-            android:layout_width="@dimen/atelier_gap"
-            android:layout_height="0dp" />
-
-        <LinearLayout
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:orientation="vertical">
-
-            <LinearLayout
-                android:id="@+id/lockscreen"
-                style="@style/AtelierTile"
-                android:layout_width="match_parent"
-                android:layout_height="0dp"
-                android:layout_weight="1"
-                android:background="@drawable/atelier_tile_lock">
-
-                <FrameLayout
-                    android:layout_width="@dimen/atelier_tile_icon"
-                    android:layout_height="@dimen/atelier_tile_icon">
-
-                    <ImageView
-                        style="@style/AtelierTileShape"
-                        android:src="@drawable/descartes_shape_clover"
-                        android:tint="@color/settingslib_materialColorTertiary" />
-
-                    <ImageView
-                        style="@style/AtelierTileGlyph"
-                        android:src="@drawable/ic_lockscreen"
-                        android:tint="@color/settingslib_materialColorOnTertiary" />
-                </FrameLayout>
-
-                <Space
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
-                    android:layout_weight="1" />
-
-                <TextView
-                    style="@style/AtelierTileTitle"
-                    android:text="@string/lockscreen_title"
-                    android:textColor="@color/settingslib_materialColorOnTertiaryContainer" />
-            </LinearLayout>
-
-            <Space
-                android:layout_width="0dp"
-                android:layout_height="@dimen/atelier_gap" />
-
-            <LinearLayout
-                android:id="@+id/statusbar"
-                style="@style/AtelierTile"
-                android:layout_width="match_parent"
-                android:layout_height="0dp"
-                android:layout_weight="1"
-                android:background="@drawable/atelier_tile_status">
-
-                <FrameLayout
-                    android:layout_width="@dimen/atelier_tile_icon"
-                    android:layout_height="@dimen/atelier_tile_icon">
-
-                    <ImageView
-                        style="@style/AtelierTileShape"
-                        android:src="@drawable/descartes_shape_burst"
-                        android:tint="@color/settingslib_materialColorSecondary" />
-
-                    <ImageView
-                        style="@style/AtelierTileGlyph"
-                        android:src="@drawable/ic_status"
-                        android:tint="@color/settingslib_materialColorOnSecondary" />
-                </FrameLayout>
-
-                <Space
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
-                    android:layout_weight="1" />
-
-                <TextView
-                    style="@style/AtelierTileTitle"
-                    android:text="@string/statusbar_title"
-                    android:textColor="@color/settingslib_materialColorOnSecondaryContainer" />
-            </LinearLayout>
-        </LinearLayout>
-    </LinearLayout>
-
-    <Space
-        android:layout_width="0dp"
-        android:layout_height="@dimen/atelier_gap" />
-
-    <LinearLayout
-        android:id="@+id/controll"
-        style="@style/AtelierTile"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:background="@drawable/atelier_tile_qs"
-        android:gravity="center_vertical"
-        android:minHeight="88dp"
-        android:orientation="horizontal"
-        android:paddingVertical="12dp"
-        android:paddingStart="14dp"
-        android:paddingEnd="14dp">
-
-        <FrameLayout
-            android:layout_width="@dimen/atelier_tile_icon"
-            android:layout_height="@dimen/atelier_tile_icon">
+            style="@style/AtelierRow">
 
             <ImageView
-                style="@style/AtelierTileShape"
-                android:src="@drawable/descartes_shape_squircle"
-                android:tint="@color/settingslib_materialColorPrimary" />
-
-            <ImageView
-                style="@style/AtelierTileGlyph"
-                android:src="@drawable/ic_controll"
-                android:tint="@color/settingslib_materialColorOnPrimary" />
-        </FrameLayout>
-
-        <LinearLayout
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="16dp"
-            android:layout_weight="1"
-            android:orientation="vertical">
+                style="@style/AtelierRowIcon"
+                android:src="@drawable/ic_themes" />
 
             <TextView
-                style="@style/AtelierTileTitle"
-                android:layout_marginTop="0dp"
+                style="@style/AtelierRowTitle"
+                android:text="@string/ui_title" />
+
+            <ImageView
+                style="@style/AtelierRowChevron"
+                android:src="@drawable/descartes_ic_chevron_right" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:background="@color/descartes_divider" />
+
+        <LinearLayout
+            android:id="@+id/lockscreen"
+            style="@style/AtelierRow">
+
+            <ImageView
+                style="@style/AtelierRowIcon"
+                android:src="@drawable/ic_lockscreen" />
+
+            <TextView
+                style="@style/AtelierRowTitle"
+                android:text="@string/lockscreen_title" />
+
+            <ImageView
+                style="@style/AtelierRowChevron"
+                android:src="@drawable/descartes_ic_chevron_right" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:background="@color/descartes_divider" />
+
+        <LinearLayout
+            android:id="@+id/statusbar"
+            style="@style/AtelierRow">
+
+            <ImageView
+                style="@style/AtelierRowIcon"
+                android:src="@drawable/ic_status" />
+
+            <TextView
+                style="@style/AtelierRowTitle"
+                android:text="@string/statusbar_title" />
+
+            <ImageView
+                style="@style/AtelierRowChevron"
+                android:src="@drawable/descartes_ic_chevron_right" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:background="@color/descartes_divider" />
+
+        <LinearLayout
+            android:id="@+id/controll"
+            style="@style/AtelierRow">
+
+            <ImageView
+                style="@style/AtelierRowIcon"
+                android:src="@drawable/ic_controll" />
+
+            <TextView
+                style="@style/AtelierRowTitle"
                 android:text="@string/quicksettings_title" />
 
-            <TextView
-                style="@style/AtelierTileSummary"
-                android:maxLines="1"
-                android:text="@string/quick_settings_summary" />
+            <ImageView
+                style="@style/AtelierRowChevron"
+                android:src="@drawable/descartes_ic_chevron_right" />
         </LinearLayout>
-
-        <ImageView
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:background="@drawable/atelier_chevron_bg"
-            android:duplicateParentState="true"
-            android:importantForAccessibility="no"
-            android:padding="10dp"
-            android:src="@drawable/atelier_arrow" />
     </LinearLayout>
 </LinearLayout>

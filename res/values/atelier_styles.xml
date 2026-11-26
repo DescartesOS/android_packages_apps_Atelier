@@ -1,15 +1,48 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-     SPDX-FileCopyrightText: DescartesOS
-     SPDX-License-Identifier: Apache-2.0
--->
 <resources>
+    <style name="AtelierRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">58dp</item>
+        <item name="android:background">@drawable/descartes_bg_row_ripple</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">18dp</item>
+    </style>
+
+    <style name="AtelierRowIcon">
+        <item name="android:layout_width">21dp</item>
+        <item name="android:layout_height">21dp</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="android:tint">@color/descartes_icon_tint</item>
+    </style>
+
+    <style name="AtelierRowTitle">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">16dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@color/descartes_text_row</item>
+        <item name="android:textSize">15.5sp</item>
+    </style>
+
+    <style name="AtelierRowChevron">
+        <item name="android:layout_width">18dp</item>
+        <item name="android:layout_height">18dp</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="android:tint">@color/descartes_chevron_tint</item>
+    </style>
+
     <style name="AtelierTile">
         <item name="android:orientation">vertical</item>
         <item name="android:padding">18dp</item>
         <item name="android:clickable">true</item>
         <item name="android:focusable">true</item>
-        <item name="android:stateListAnimator">@animator/descartes_press</item>
     </style>
 
     <style name="AtelierTileShape">
@@ -17,12 +50,11 @@
         <item name="android:layout_height">match_parent</item>
         <item name="android:duplicateParentState">true</item>
         <item name="android:importantForAccessibility">no</item>
-        <item name="android:stateListAnimator">@animator/atelier_shape_spin</item>
     </style>
 
     <style name="AtelierTileGlyph">
-        <item name="android:layout_width">24dp</item>
-        <item name="android:layout_height">24dp</item>
+        <item name="android:layout_width">22dp</item>
+        <item name="android:layout_height">22dp</item>
         <item name="android:layout_gravity">center</item>
         <item name="android:importantForAccessibility">no</item>
     </style>
@@ -30,11 +62,11 @@
     <style name="AtelierTileTitle">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
-        <item name="android:fontFamily">variable-title-large-emphasized</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
         <item name="android:maxLines">2</item>
         <item name="android:ellipsize">end</item>
-        <item name="android:textColor">@color/settingslib_materialColorOnSurface</item>
-        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/descartes_text_primary</item>
+        <item name="android:textSize">16.5sp</item>
     </style>
 
     <style name="AtelierTileSummary">
@@ -43,7 +75,7 @@
         <item name="android:layout_marginTop">4dp</item>
         <item name="android:maxLines">2</item>
         <item name="android:ellipsize">end</item>
-        <item name="android:textColor">@color/settingslib_materialColorOnSurfaceVariant</item>
-        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/descartes_text_secondary</item>
+        <item name="android:textSize">13.5sp</item>
     </style>
 </resources>
