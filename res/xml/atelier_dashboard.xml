@@ -55,15 +55,6 @@
         android:title="@string/descartes_section_system_device">
 
         <Preference
-            android:key="atelier_laboratory"
-            android:icon="@drawable/atelier_ic_laboratory"
-            android:title="@string/descartes_laboratory_title">
-            <intent
-                android:targetPackage="com.descartes.laboratory"
-                android:targetClass="com.descartes.laboratory.LaboratoryActivity" />
-        </Preference>
-
-        <Preference
             android:key="atelier_misc"
             android:icon="@drawable/atelier_ic_misc"
             android:title="@string/misc_title"

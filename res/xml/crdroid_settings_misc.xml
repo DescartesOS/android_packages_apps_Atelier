@@ -118,7 +118,6 @@
         android:summary="@string/penguin_glass_tab_bars_summary"
         android:defaultValue="true" />
 
-    <!-- Liquid Glass: Laboratory has the style and the per-app lists -->
     <com.crdroid.settings.preferences.SecureSettingSwitchPreference
         android:key="penguin_liquid_glass"
         android:icon="@drawable/ic_blur"
