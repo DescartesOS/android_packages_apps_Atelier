@@ -1445,7 +1445,6 @@
     <string name="qs_panel_style_card">Card style</string>
     <string name="qs_panel_style_classic">Classic style</string>
     <string name="qs_panel_style_coloros" translatable="false">ColorOS</string>
-    <string name="qs_panel_style_nothingos" translatable="false">NothingOS</string>
     <string name="qs_panel_style_hyperos" translatable="false">HyperOS</string>
     <string name="qs_panel_style_axion" translatable="false">Modular</string>
 
@@ -1911,7 +1910,6 @@ To setup Depth Wallpaper Feature:
     <string name="vehicle_motion_cues_sensitivity_summary">Strength of the dot translations relative to vehicle forces</string>
     <string name="vehicle_motion_cues_dot_count_title">Dot Count</string>
     <string name="vehicle_motion_cues_dot_count_summary">Number of animated motion cue dots shown along the screen margins</string>
-    <string name="qs_panel_style_motorola" translatable="false">Motorola HelloUI</string>
     <string name="descartes_laboratory_title">Descartes Laboratory</string>
     <string name="descartes_laboratory_summary">DeX, Liquid Glass, styles, experiments and more</string>
     <string name="liquid_glass_title">Liquid Glass</string>
