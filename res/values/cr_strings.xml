@@ -1920,4 +1920,10 @@ To setup Depth Wallpaper Feature:
     <string name="liquid_glass_refraction_summary">How far the rim of the glass bends what is behind it</string>
     <string name="ax_glass_title">Lighter Quick Settings glass</string>
     <string name="ax_glass_summary">Blur tiles with AxionBlur, which is lighter on mid-range devices</string>
+
+    <!-- Status bar burn-in protection -->
+    <string name="status_bar_burn_in_title">OLED burn-in protection</string>
+    <string name="status_bar_burn_in_summary">Slightly shift status bar icons over time</string>
+    <string name="status_bar_burn_in_interval_title">Shift interval</string>
+    <string name="status_bar_burn_in_interval_unit">s</string>
 </resources>

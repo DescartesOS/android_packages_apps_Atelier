@@ -245,6 +245,10 @@ public class StatusBar extends SettingsPreferenceFragment implements
         Settings.System.putStringForUser(resolver,
                 Settings.System.LOCKSCREEN_SHOW_CUSTOM_CARRIER_TEXT, "", UserHandle.USER_CURRENT);
 
+        Settings.System.putStringForUser(resolver,
+                "status_bar_burn_in_protection", null, UserHandle.USER_CURRENT);
+        Settings.System.putStringForUser(resolver,
+                "status_bar_burn_in_interval", null, UserHandle.USER_CURRENT);
         BatteryBar.reset(mContext);
         Clock.reset(mContext);
         DynamicBar.Companion.reset(mContext);
