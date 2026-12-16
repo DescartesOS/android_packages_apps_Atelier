@@ -300,6 +300,9 @@
     <string name="doze_vibrate_summary">Duration to vibrate when pulsing notifications</string>
     <string name="sensor_warning_message">Settings based on sensors are subject to hardware compatibility. Enabling sensors for ambient display may increase power drain.</string>
 
+    <string name="contour_glow_title">Contour Glow</string>
+    <string name="contour_glow_summary">Softly highlight the screen edges on the lock screen and notification shade</string>
+
     <!-- Edge light -->
     <string name="edge_light_title">Edge light</string>
     <string name="edge_light_summary">Light up the side edges of the screen on notification pulse</string>
